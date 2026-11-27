@@ -23,13 +23,14 @@ anyone. In practice the rule means:
 
 | Path | Purpose |
 |---|---|
-| `_config.yml` | Site settings, plugins (jekyll-feed, jekyll-seo-tag, jekyll-sitemap) and the default post layout |
+| `_config.yml` | Site settings, plugins (jekyll-feed, jekyll-seo-tag, jekyll-sitemap), LinkedIn profile for the footer and the default post layout |
 | `CNAME` | Custom domain for GitHub Pages |
 | `index.md` | Home page: posts grouped by theme |
 | `about.md` | About page and disclaimer |
 | `_data/themes.yml` | Readable theme names and their order on the home page |
-| `_layouts/post.html` | Minima 2.5.1 post layout plus the funding footer and Mermaid diagrams |
+| `_layouts/post.html` | Minima 2.5.1 post layout plus the funding footer, LinkedIn share button and Mermaid diagrams |
 | `_includes/funding.html` | European Union funding acknowledgment, shown when a post has `indicate: true` |
+| `_includes/linkedin-share.html` | LinkedIn's official share button at the end of each post |
 | `_includes/mermaid.html` | Draws fenced `mermaid` code blocks as diagrams |
 | `_posts/` | Published posts, named `YYYY-MM-DD-slug.md` |
 

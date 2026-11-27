@@ -1,0 +1,14 @@
+{%- comment -%}
+LinkedIn's official share button, from
+https://learn.microsoft.com/en-us/linkedin/consumer/integrations/self-serve/plugins/share-plugin
+It loads LinkedIn's script, so it is included in post pages only. Readers who block the script
+get the plain share link in <noscript> instead.
+{%- endcomment -%}
+{%- assign share_url = page.url | absolute_url -%}
+<div class="share">
+  <script src="https://platform.linkedin.com/in.js" type="text/javascript">lang: en_US</script>
+  <script type="IN/Share" data-url="{{ share_url }}"></script>
+  <noscript>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ share_url | url_encode }}">Share on LinkedIn</a>
+  </noscript>
+</div>

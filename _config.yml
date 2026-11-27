@@ -4,6 +4,7 @@ description: >-
   Notes from enterprise architecture work on federated health data.
 url: https://blog.van-den-brand.nl
 baseurl: ""
+linkedin_username: jan-van-den-brand-1236a63a  # shown in the Minima footer
 
 theme: minima
 plugins:
