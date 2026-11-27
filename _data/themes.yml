@@ -1,0 +1,9 @@
+# Display order and readable names of the post themes.
+- slug: federated-health-data
+  name: Federated health data in practice
+- slug: governance-as-architecture
+  name: Governance as architecture
+- slug: architects-craft
+  name: The architect's craft
+- slug: translating-between-worlds
+  name: Translating between worlds

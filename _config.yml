@@ -1,0 +1,29 @@
+title: Architecture notes
+author: Jan van den Brand
+description: >-
+  Notes from enterprise architecture work on federated health data.
+url: https://blog.van-den-brand.nl
+baseurl: ""
+
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+# README.md is for people browsing the repository, not a page of the site.
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

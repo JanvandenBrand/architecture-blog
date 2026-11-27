@@ -1,0 +1,10 @@
+# Local build output
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Local Ruby dependencies
+.bundle/
+vendor/
+Gemfile.lock
