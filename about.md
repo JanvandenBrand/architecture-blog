@@ -13,4 +13,4 @@ colleagues who work with health data.
 
 ## Disclaimer
 
-[PLACEHOLDER – disclaimer wording to be confirmed with Erasmus MC communications]
+The INDICATE project receives funding from the European Union’s Digital Europe Programme under Grant Agreement No. 101167778. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Commission. Neither the European Union nor the granting authority can be held responsible for them.
