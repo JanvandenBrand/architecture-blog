@@ -110,7 +110,5 @@ These ideas leave the following questions open:
 - Does a Data Provider also add its own rules?
 - Does the data space's minimal set also run at each Data Provider, besides the first gate? If so, how would the data space know it has not been changed there?
 - Which decisions can rules make, and which stay with people, such as ethics approval and the Data Provider's authorization to run a study?
-- Who issues the verifiable credential, and on which trust framework?
 - How are obligations such as "no redistribution" enforced after access?
 - What is the right legal term for participants holding each other to the agreements?
-- Do the accession agreement and terms of use need rework?
